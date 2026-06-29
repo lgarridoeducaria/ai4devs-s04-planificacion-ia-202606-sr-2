@@ -1,0 +1,3 @@
+La IA ha creado maravillosamente los casos de uso y bien estructurados, pero inicialmente solo ha pensado en los casos de que todo esté bien configurado.
+El patrón de "poke holes" ha sido muy útil ya que obliga a cuestionar cada suposición y piensa en lo que no se suele pensar normalmente cuando se está describiendo una funcionalidad.
+Como PO no solo tenog que ocuparme de que las funcionalidades estén bien descritas sino de que esté cubierto cada uno de los casos incluidos los errores y podibles contingencias
